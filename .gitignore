@@ -8,6 +8,10 @@ Thumbs.db
 .classpath
 .project
 
+# Compiled Java output
+bin/
+*.class
+
 # Secrets & Environment
 .env
 .env.*
